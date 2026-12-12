@@ -3,7 +3,7 @@
 
 package:
   name: r-r2rtf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab2dc98f961f8ba1d058b8614d29c8c163f7bd4c39f9c9555a6c22f0caa26a55
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
